@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+### Patch Changes
+
+- 6e89e9d: Refresh dependencies and CI: update `papaparse`, development tooling, GitHub Actions pins, and pre-commit hooks, and clear the `semver` ReDoS audit advisory.
+
 ## 0.2.1
 
 ### Patch Changes
