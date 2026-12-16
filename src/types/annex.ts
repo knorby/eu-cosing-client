@@ -109,11 +109,7 @@ export interface AnnexVIEntry extends AnnexEntryBase, AnnexConditions {
 
 /** Union of all annex entry shapes. */
 export type AnnexEntry =
-  | AnnexIIEntry
-  | AnnexIIIEntry
-  | AnnexIVEntry
-  | AnnexVEntry
-  | AnnexVIEntry;
+  AnnexIIEntry | AnnexIIIEntry | AnnexIVEntry | AnnexVEntry | AnnexVIEntry;
 
 /** Maps an annex to its specific entry type (used by `parseAnnexCsv`). */
 export interface AnnexEntryForMap {
