@@ -1,6 +1,6 @@
 {
   "name": "@knorby/eu-cosing-client",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "A universal TypeScript client for the European Commission's CosIng cosmetic ingredient database.",
   "license": "Apache-2.0",
   "repository": {
@@ -63,21 +63,21 @@
     ]
   },
   "dependencies": {
-    "papaparse": "^5.5.3"
+    "papaparse": "^5.7.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
-    "@changesets/cli": "^3.0.3",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.2",
-    "@types/node": "^26.6.3",
-    "@types/papaparse": "^5.3.16",
-    "@vitest/coverage-v8": "^5.0.2",
+    "@biomejs/biome": "^2.6.11",
+    "@changesets/cli": "^3.2.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.0",
     "tsup": "^9.0.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public",
